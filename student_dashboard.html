@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="bg-black text-white">
+    <div class="container">
+        <h1>Welcome Student!</h1>
+        <a href="{{ url_for('logout') }}">Logout</a>
+        <p>This is student dashboard template.</p>
+    </div>
+</body>
+</html>

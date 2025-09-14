@@ -1,0 +1,22 @@
+body.bg-black {
+    background-color: black;
+    color: white;
+}
+
+body.bg-gray {
+    background-color: #cccccc;
+    color: black;
+}
+
+.container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
